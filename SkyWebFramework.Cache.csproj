@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
 		<!-- Multi-targeting for LTS versions only (.NET 6 and 8) -->
 		<TargetFrameworks>net6.0;net8.0</TargetFrameworks>

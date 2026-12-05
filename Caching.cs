@@ -125,7 +125,7 @@ namespace SkyWebFramework.Caching
             try
             {
                 var actual = Key(key);
-                if (_cache.TryGetValue(actual, out T value))
+                if (_cache.TryGetValue(actual, out T? value))
                 {
                     Metrics.RecordHit();
                     _logger.LogDebug("Memory cache GET hit for {Key}", actual);
@@ -739,7 +739,7 @@ namespace SkyWebFramework.Caching
             Func<Task<T>> factory,
             CacheEntryOptions? options = null)
         {
-            if (cache.TryGetValue(key, out T existing))
+            if (cache.TryGetValue(key, out T? existing))
                 return existing;
 
             var value = await factory();
