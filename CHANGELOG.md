@@ -2,7 +2,7 @@
 
 All notable changes to **SkyWebFramework.Caching** are documented in this file.
 
-## [1.0.2] - 2026-12-05
+## [1.0.3] - 2026-12-05
 
 ### Changed
 - Fixed CS8600 nullable warnings in Caching.cs and added CHANGELOG.md, CONTRIBUTING.md, and SECURITY.md.
